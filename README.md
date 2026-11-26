@@ -1,9 +1,9 @@
-# [Tytuł projektu]
+# [Ruch rowerowy z liczników i pogoda (wstępnie)]
 
-Projekt zespołowy z przedmiotu **Sztuczna inteligencja w przetwarzaniu geodanych** (geoinformatyka, I stopień).
+Projekt zespołowy z przedmiotu **Sztuczna inteligencja w przetwarzaniu geodanych** (geoinformatyka, studia jednolite magisterskie).
 
-- **Zespół:** [imię i nazwisko (@login GitHub)], [imię i nazwisko (@login)], [imię i nazwisko (@login)]
-- **Temat:** [numer i nazwa tematu z listy albo temat własny]
+- **Zespół:** [Aleksandra Jędryka (AleksandraJedryka], [Karolina Gudyka (karolinagudyka)]
+- **Temat:** [Numer 9 -Ruch rowerowy z liczników i pogoda]
 - **Obszar:** Kraków [inny obszar uzasadnijcie w karcie projektu]
 
 ## Pytanie
